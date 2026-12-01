@@ -78,7 +78,7 @@ Requirements:
     'installable': True,
     'auto_install': False,
     'application': True,
-    'images': ['static/description/AiChatbot.gif']
+    'images': ['static/description/img/ai-chatbot-banner-v2.gif']
 }
 
 

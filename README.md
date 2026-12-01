@@ -3,7 +3,7 @@
 Bring LLM agents **into** Odoo, and expose Odoo **to** external AI clients through the
 [Model Context Protocol (MCP)](https://modelcontextprotocol.io).
 
-![AI chat inside Odoo](static/description/AiChatbot.gif)
+![Ai ChatBot: AI in Odoo](static/description/img/ai-chatbot-banner-v2.gif)
 
 ## What it does
 
