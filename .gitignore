@@ -44,3 +44,7 @@ scratch/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local editor / AI-tool files
+.vscode/
+CLAUDE.md
