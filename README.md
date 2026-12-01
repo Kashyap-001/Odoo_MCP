@@ -1,5 +1,10 @@
 # Odoo MCP Gateway: AI agents for Odoo 18
 
+[![Checks](https://github.com/Kashyap-001/Odoo_MCP/actions/workflows/checks.yml/badge.svg)](https://github.com/Kashyap-001/Odoo_MCP/actions/workflows/checks.yml)
+[![Release](https://img.shields.io/github/v/release/Kashyap-001/Odoo_MCP)](https://github.com/Kashyap-001/Odoo_MCP/releases)
+![Odoo 18](https://img.shields.io/badge/Odoo-18-714B67)
+[![License: LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue)](LICENSE)
+
 Bring LLM agents **into** Odoo, and expose Odoo **to** external AI clients through the
 [Model Context Protocol (MCP)](https://modelcontextprotocol.io).
 
@@ -59,4 +64,4 @@ data/           default tools, prompt templates, access rules, cron
 
 ## License
 
-LGPL-3. Built by [Kashyap Patel](https://github.com/Kashyap-001).
+[LGPL-3](LICENSE). Built by [Kashyap Patel](https://github.com/Kashyap-001).
