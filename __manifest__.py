@@ -3,8 +3,8 @@
     'version': '18.0.1.0.0',
     'category': 'Technical',
     'license': 'LGPL-3',
-    'author': 'AI Gateway Contributors',
-    'website': 'https://github.com/your-org/odoo-mcp-gateway',
+    'author': 'Kashyap Patel',
+    'website': 'https://github.com/Kashyap-001/Odoo_MCP',
     'summary': 'Ai ChatBot for Odoo 18 — LLM Integration with Tool Registry',
     'description': '''
 Ai ChatBot is a production-ready Odoo 18 module for integrating Large Language Models
